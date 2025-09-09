@@ -76,6 +76,23 @@ class Utility
             return str;
         }
 
+        static string genrate_key(char_type type)
+        {
+            string str ;
+            for (int i = 0 ; i < 4 ; i++)
+            {
+                for(int j = 0 ; j < 4 ; j++)
+                {
+                    str = str + random_string(4, type);
+                    if (j != 3)
+                    {
+                        cout << "-";
+                    }
+                }
+            }
+            return str;
+        }
+
 };
 
 int main()
