@@ -135,7 +135,26 @@ class Utility
             b = temp;
         }   
 
+        static void shuffle_array(int arr[], int size)
+        {
+            for (int i = 0; i < size; i++)
+            {
+                int random_index = random_number(0, size - 1);
+                swap(arr[i], arr[random_index]);
+            }
+        }
+
+        static void shuffle_string(string &str)
+        {
+            int size = str.length();
+            for (int i = 0; i < size; i++)
+            {
+                int random_index = random_number(0, size - 1);
+                swap(str[i], str[random_index]);
+            }
+        }
         
+
 };  
 
 int main()
