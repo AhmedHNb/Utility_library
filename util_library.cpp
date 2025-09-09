@@ -93,7 +93,50 @@ class Utility
             return str;
         }
 
-};
+        static void swap(int &a, int &b)
+        {
+            int temp = a;
+            a = b;
+            b = temp; 
+        }
+
+        static void swap(char &a, char &b)
+        {
+            char temp = a;
+            a = b;
+            b = temp;
+        }
+
+        static void swap(string &a, string &b)
+        {
+            string temp = a;
+            a = b;
+            b = temp;
+        }
+
+        static void swap(double &a, double &b)
+        {
+            double temp = a;
+            a = b;
+            b = temp;
+        }
+
+        static void swap(float &a, float &b)
+        {
+            float temp = a;
+            a = b;
+            b = temp;
+        }
+
+        static void swap(long &a, long &b)
+        {
+            long temp = a;
+            a = b;
+            b = temp;
+        }   
+
+        
+};  
 
 int main()
 {
