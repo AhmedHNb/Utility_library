@@ -182,6 +182,18 @@ class Utility
             }
         }
 
+        static string tabs(int number_of_tabs)
+        {
+            string str = "";
+            for (int i = 0; i < number_of_tabs; i++)
+            {
+                str = str + "\t";
+            }
+            return str;
+        }
+
+        
+
 
 
 
