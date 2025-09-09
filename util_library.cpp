@@ -93,6 +93,17 @@ class Utility
             return str;
         }
 
+        static string genrate_keys(int number_of_keys, char_type type)
+        {
+            string str = "";
+            for (int i = 0 ; i < number_of_keys ; i++)
+            {
+                str = str + genrate_key(type);
+                str = str + "\n";
+            }
+            return str;
+        }
+
         static void swap(int &a, int &b)
         {
             int temp = a;
@@ -170,6 +181,8 @@ class Utility
                 arr[i] = random_string(length, type);
             }
         }
+
+
 
 
 
