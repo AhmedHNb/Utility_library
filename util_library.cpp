@@ -192,7 +192,29 @@ class Utility
             return str;
         }
 
+        static string encrypt_text(string text, int key)
+        {
+            string encrypted_text = "";
+            for (char c : text)
+            {
+                encrypted_text += (c + key);
+            }
+            return encrypted_text;
+        }
+
+        static string decrypt_text(string text, int key)
+        {
+            string decrypted_text = "";
+            for (char c : text)
+            {
+                decrypted_text += (c - key);
+            }
+            return decrypted_text;
+        }
+
         
+
+
 
 
 
