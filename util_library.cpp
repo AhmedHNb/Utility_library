@@ -66,6 +66,16 @@ class Utility
             }
         }
 
+        static string random_string(int length, char_type type)
+        {
+            string str = "";
+            for (int i = 0; i < length; i++)
+            {
+                str = str + random_char(type);
+            }
+            return str;
+        }
+
 };
 
 int main()
