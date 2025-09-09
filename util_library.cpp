@@ -153,7 +153,26 @@ class Utility
                 swap(str[i], str[random_index]);
             }
         }
-        
+
+        static void fill_array_randomly(int arr[], int size, int min, int max)
+        {
+            for (int i = 0; i < size; i++)
+            {
+                arr[i] = random_number(min, max);
+            }
+        }
+
+        static void fill_array_randomly(string arr[], int size, int min_str_len, int max_str_len, char_type type)
+        {
+            for (int i = 0; i < size; i++)
+            {
+                int length = random_number(min_str_len, max_str_len);
+                arr[i] = random_string(length, type);
+            }
+        }
+
+
+
 
 };  
 
