@@ -1,0 +1,74 @@
+#include <iostream>
+#include <string>
+#include <ctime>
+
+
+using namespace std;
+
+class Utility 
+{
+    public :
+
+        enum char_type 
+        {
+            small_letter = 1, capital_letter = 2,
+            digit = 3, mix_chars = 4, special_character = 5
+        };
+
+        static void Srand()
+        {
+            srand((unsigned)time(NULL));
+        }
+
+        static int random_number(int min, int max)
+        {
+            return rand() % (max - min + 1) + min;
+        }
+        
+        static char random_char(char_type type)
+        {
+            if (type == mix_chars)
+            {
+                type = (char_type)random_number(1, 3);
+            }
+
+            switch (type)
+            {
+                case small_letter:
+                {    
+                    return (char)random_number(97, 122);
+                    break;
+                }        
+                
+                case capital_letter:
+                {
+                    return (char)random_number(65, 90);
+                    break;
+                }
+                
+                case digit:
+                {    
+                    return (char)random_number(48, 57);
+                    break;
+                }    
+                
+                case special_character:
+                {
+                    return (char)random_number(33, 47);
+                    break;
+                }            
+                
+                default:
+                {
+                    return ' ';
+                    break;
+                }
+            }
+        }
+
+};
+
+int main()
+{
+    return 0;
+}
